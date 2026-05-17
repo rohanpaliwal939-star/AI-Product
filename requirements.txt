@@ -1,0 +1,26 @@
+# Keep this list minimal — every package adds cold-start time on Render's free tier.
+
+# Web framework + ASGI server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# Config
+python-dotenv==1.0.1
+
+# Database (SQLite via SQLAlchemy, no extra driver needed — sqlite3 is stdlib)
+SQLAlchemy==2.0.36
+
+# HTTP client for WhatsApp / Bhashini calls
+httpx==0.28.1
+
+# LLM
+google-generativeai==0.8.3
+
+# --- Offline fallbacks (used only if Bhashini credentials are not set) ---
+# faster-whisper: local Hindi speech-to-text
+faster-whisper==1.1.0
+# gTTS: Google Translate TTS (free, no key) for Hindi text-to-speech
+gTTS==2.5.4
+
+# --- Test-only dependencies ---
+pytest==8.3.4

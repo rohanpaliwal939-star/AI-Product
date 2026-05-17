@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Database files
+*.db
+*.db-journal
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Audio scratch files
+/tmp_audio/
+*.ogg
+*.wav
+*.mp3
