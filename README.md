@@ -10,7 +10,7 @@ cost** using only free tiers.
 | Messaging        | **WhatsApp Cloud API** (Meta)    | Free ≤ 1000 convos/month     |
 | Speech (Hindi)   | **Bhashini** (Govt of India)     | Free                         |
 | Speech fallback  | faster-whisper + gTTS            | Free, runs locally           |
-| LLM              | **Gemini 1.5 Flash**             | Free (15 RPM, 1M tokens/day) |
+| LLM              | **Gemini 2.5 Flash**             | Free (15 RPM, 1M tokens/day) |
 | Database         | **SQLite** (file)                | Free                         |
 
 > If Bhashini credentials are missing or Bhashini is down, the app
@@ -26,7 +26,7 @@ cost** using only free tiers.
 3. **New numbers** are walked through a short Hindi onboarding
    (name → cattle type → breed → age → milk yield → lactation stage),
    one question per turn. Progress is saved, so they can resume anytime.
-4. Once onboarded, questions go to **Gemini 1.5 Flash** with an expert
+4. Once onboarded, questions go to **Gemini 2.5 Flash** with an expert
    Hindi cattle-feed system prompt (knows berseem, jowar, bajra, maize
    fodder, mustard/cottonseed cake, GNC, mineral mixture; season-aware;
    refers sickness to a vet — never diagnoses).

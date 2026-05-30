@@ -1,5 +1,5 @@
 """
-Gemini 1.5 Flash wrapper.
+Gemini 2.5 Flash wrapper.
 
 Free tier limits (no billing required): 15 requests/min, 1M tokens/day.
 If the key is missing or the API call fails, we return a safe Hindi
