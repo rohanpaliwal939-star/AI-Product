@@ -9,6 +9,19 @@
 #    that is fine; data resets if the instance is recreated. Add a Render
 #    persistent disk later if you need durability.
 services:
+  # --- Marketing website (static) ---
+  # Plain HTML/CSS in /website. No build step. Free static-site plan.
+  # Used as the public face for the bot and for Meta business verification
+  # (Meta requires a website URL + privacy policy URL during the review).
+  - type: web
+    name: savera-pashuaahaar
+    runtime: static
+    plan: free
+    buildCommand: ""
+    staticPublishPath: ./website
+    pullRequestPreviewsEnabled: false
+
+  # --- WhatsApp bot backend (FastAPI) ---
   - type: web
     name: farmer-cattle-feed-agent
     runtime: python
