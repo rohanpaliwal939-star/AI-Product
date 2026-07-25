@@ -1,7 +1,11 @@
-# Savera Pashu Aahaar — Marketing Website
+# Savera Pashu Aahaar — Brand Website
 
-A small static website built for **Meta business verification** and to give farmers
-(and partners) a public face for the WhatsApp service.
+A small static website for the **Savera Pashu Aahaar cattle feed brand**
+(Prayagraj, Uttar Pradesh) — used for **Meta business verification** and as the
+public face for the brand and its free WhatsApp farmer-support service.
+Product details (Milk Booster composition, contacts, addresses) come from the
+printed 50 kg pack: marketed by Atuma Cattle Feed (Naini, Prayagraj),
+manufactured by Saket Industries (Kaushambi, UP).
 
 It is plain HTML + one CSS file — no build step, no dependencies, no JavaScript
 frameworks. Deploys free on any static host.
@@ -15,13 +19,15 @@ frameworks. Deploys free on any static host.
 | `terms.html` | Terms of service |
 | `style.css` | Shared styles |
 
-## Before you deploy — edit these placeholders
+## Before you deploy — remaining placeholders
 
-Search-and-replace across all three HTML files:
-
-- `savera.pashuaahaar@gmail.com` → your real contact email
 - "Coming soon — pending Meta business verification" → your WhatsApp number, once live
 - Last-updated date in `privacy.html` and `terms.html` if you change content
+
+Real contact details (already filled in): `atumafeed@gmail.com`,
++91 63070 35903, Atuma Cattle Feed, ADA Colony, Naini, Prayagraj — 211008.
+The live domain is `saverapashuaahar.com` (note the spelling — pashu**aahar**,
+not pashu­aahaar), registered at GoDaddy and pointed at Render.
 
 ## Deploy options (all free, no card)
 
