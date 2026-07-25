@@ -19,13 +19,13 @@ frameworks. Deploys free on any static host.
 | `terms.html` | Terms of service |
 | `style.css` | Shared styles |
 
-## Before you deploy — remaining placeholders
+## Before you deploy
 
-- "Coming soon — pending Meta business verification" → your WhatsApp number, once live
-- Last-updated date in `privacy.html` and `terms.html` if you change content
+- Update the last-updated date in `privacy.html` and `terms.html` if you change content
 
 Real contact details (already filled in): `atumafeed@gmail.com`,
-+91 63070 35903, Atuma Cattle Feed, ADA Colony, Naini, Prayagraj — 211008.
++91 63070 35903 (phone & WhatsApp), Atuma Cattle Feed, ADA Colony, Naini,
+Prayagraj — 211008.
 The live domain is `saverapashuaahar.com` (note the spelling — pashu**aahar**,
 not pashu­aahaar), registered at GoDaddy and pointed at Render.
 
