@@ -25,7 +25,7 @@ frameworks. Deploys free on any static host.
 - Last-updated date in `privacy.html` and `terms.html` if you change content
 
 Real contact details (already filled in): `atumafeed@gmail.com`,
-+91 93054 17364, Atuma Cattle Feed, ADA Colony, Naini, Prayagraj — 211008.
++91 63070 35903, Atuma Cattle Feed, ADA Colony, Naini, Prayagraj — 211008.
 The live domain is `saverapashuaahar.com` (note the spelling — pashu**aahar**,
 not pashu­aahaar), registered at GoDaddy and pointed at Render.
 

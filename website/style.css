@@ -323,6 +323,32 @@ section { padding: 96px 0; }
 .nutrient.hero-stat .name { color: rgba(255,255,255,0.85); }
 .fine-print { font-size: 0.85rem; color: var(--ink-soft); }
 
+.sku-row { display: flex; gap: 18px; margin: 8px 0 26px; flex-wrap: wrap; }
+.sku {
+  flex: 1 1 200px;
+  background: var(--white);
+  border: 1.5px solid var(--line);
+  border-top: 5px solid var(--amber);
+  border-radius: var(--radius-sm);
+  padding: 20px 20px 16px;
+  box-shadow: 0 4px 18px rgba(9, 38, 23, 0.06);
+}
+.sku .size {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--green-800);
+  line-height: 1.1;
+}
+.sku .lab {
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--amber-deep);
+  margin-bottom: 8px;
+}
+.sku p { font-size: 0.9rem; color: var(--ink-soft); }
+
 .product-copy h3 {
   font-size: 1.9rem;
   font-weight: 800;
@@ -648,7 +674,8 @@ footer {
   .buy-grid, .contact-grid { grid-template-columns: 1fr; }
   .nutrient-grid { grid-template-columns: repeat(4, 1fr); }
   .footer-grid { grid-template-columns: 1fr; gap: 28px; }
-  .nav-links { display: none; }
+  .nav-cta { font-size: 0.8rem; padding: 9px 14px; }
+  .brand-name .en { display: none; }
 }
 @media (max-width: 560px) {
   section { padding: 68px 0; }
