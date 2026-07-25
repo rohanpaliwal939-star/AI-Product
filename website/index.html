@@ -4,40 +4,99 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Savera Pashu Aahaar — Premium Cattle Feed | सही पोषण, ज़्यादा दूध</title>
-  <meta name="description" content="Savera Pashu Aahaar is a premium cattle feed brand from Prayagraj, Uttar Pradesh. Balanced nutrition for cows and buffaloes — 20% crude protein, vitamins and minerals — plus free Hindi feeding support for farmers on WhatsApp." />
+  <meta name="description" content="Savera Pashu Aahaar is a premium cattle feed brand from Prayagraj, Uttar Pradesh. Balanced nutrition for cows and buffaloes — 20% crude protein with vitamins and minerals — plus free Hindi feeding support for farmers on WhatsApp." />
   <meta name="keywords" content="Savera Pashu Aahaar, cattle feed, pashu aahar, milk booster, dairy farming, Prayagraj, Uttar Pradesh, cow feed, buffalo feed" />
   <meta property="og:title" content="Savera Pashu Aahaar — Premium Cattle Feed" />
-  <meta property="og:description" content="सही पोषण, ज़्यादा दूध — premium balanced cattle feed for cows and buffaloes, with free WhatsApp feeding support in Hindi for our farmers." />
+  <meta property="og:description" content="सही पोषण, ज़्यादा दूध — premium balanced cattle feed for cows and buffaloes, with free WhatsApp feeding support in Hindi." />
   <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<!-- Reusable Savera logo mark: sunrise over green fields -->
-<svg width="0" height="0" style="position:absolute">
+<!-- ======= Shared SVG artwork ======= -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd257"/><stop offset="1" stop-color="#f0930f"/>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe3f5"/><stop offset="1" stop-color="#eef7e6"/>
+    </linearGradient>
+
+    <!-- Circular sunrise logo -->
     <g id="savera-logo">
-      <circle cx="60" cy="60" r="58" fill="#fdf6d8" stroke="#ffffff" stroke-width="2"/>
-      <g stroke="#f9e79b" stroke-width="5" stroke-linecap="round">
-        <line x1="60" y1="14" x2="60" y2="28"/>
-        <line x1="30" y1="26" x2="38" y2="38"/>
-        <line x1="90" y1="26" x2="82" y2="38"/>
-        <line x1="14" y1="52" x2="28" y2="56"/>
-        <line x1="106" y1="52" x2="92" y2="56"/>
+      <circle cx="60" cy="60" r="58" fill="#fdf6d8"/>
+      <circle cx="60" cy="60" r="58" fill="none" stroke="#ffffff" stroke-width="3"/>
+      <g stroke="#f7c94b" stroke-width="5" stroke-linecap="round" opacity="0.9">
+        <line x1="60" y1="12" x2="60" y2="26"/>
+        <line x1="29" y1="24" x2="37" y2="36"/>
+        <line x1="91" y1="24" x2="83" y2="36"/>
+        <line x1="13" y1="50" x2="27" y2="54"/>
+        <line x1="107" y1="50" x2="93" y2="54"/>
       </g>
-      <circle cx="60" cy="58" r="24" fill="#f6b921"/>
-      <path d="M2 78 Q30 58 60 74 Q90 58 118 78 L118 90 Q60 70 2 90 Z" fill="#2e8b40"/>
-      <path d="M0 84 Q60 62 120 84 L120 120 L0 120 Z" fill="#1f7a33"/>
-      <text x="60" y="104" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="30" font-weight="700" fill="#ffffff">सवेरा</text>
+      <circle cx="60" cy="57" r="24" fill="url(#sunGrad)"/>
+      <path d="M2 76 Q30 56 60 72 Q90 56 118 76 L118 88 Q60 68 2 88 Z" fill="#2e8b40"/>
+      <path d="M0 82 Q60 60 120 82 L120 120 L0 120 Z" fill="#1f7a33"/>
+      <path d="M0 82 Q60 60 120 82 L120 92 Q60 72 0 92 Z" fill="#26913c"/>
+      <text x="60" y="105" text-anchor="middle" font-family="Mukta, 'Noto Sans Devanagari', sans-serif" font-size="30" font-weight="800" fill="#ffffff">सवेरा</text>
+    </g>
+
+    <!-- Grazing cow silhouette -->
+    <g id="cow">
+      <path d="M6 22 c0-7 6-11 14-11 h16 c6 0 10 3 10 8 l0 3 6 8 h-6 l-4 -6 -1 12 h-5 l-1 -8 h-16 l-1 8 h-5 l-1 -12 c-4 -1 -6 -6 -6 -2 z" />
+    </g>
+
+    <!-- Product bag -->
+    <g id="savera-bag">
+      <!-- bag body -->
+      <rect x="18" y="16" width="264" height="392" rx="18" fill="#fdfcf7"/>
+      <rect x="18" y="16" width="264" height="392" rx="18" fill="none" stroke="#e4ddcb" stroke-width="2"/>
+      <!-- top crimp -->
+      <path d="M42 16 l12 -9 12 9 12 -9 12 9 12 -9 12 9 12 -9 12 9 12 -9 12 9 12 -9 12 9 12 -9 12 9 12 -9 12 9 12 -9 12 9" fill="none" stroke="#d8d0bc" stroke-width="3" stroke-linejoin="round"/>
+      <!-- side rails -->
+      <rect x="18" y="16" width="22" height="392" rx="11" fill="#ef8a1d"/>
+      <rect x="260" y="16" width="22" height="392" rx="11" fill="#ef8a1d"/>
+      <!-- logo -->
+      <use href="#savera-logo" transform="translate(96,34) scale(0.9)"/>
+      <!-- product name lozenge -->
+      <rect x="70" y="152" width="160" height="40" rx="20" fill="#ef8a1d"/>
+      <text x="150" y="181" text-anchor="middle" font-family="Mukta, 'Noto Sans Devanagari', sans-serif" font-size="27" font-weight="800" fill="#ffffff">पशु आहार</text>
+      <!-- variant pill -->
+      <rect x="88" y="200" width="124" height="30" rx="15" fill="#fdf6d8" stroke="#ef8a1d" stroke-width="2"/>
+      <text x="150" y="222" text-anchor="middle" font-family="Mukta, sans-serif" font-size="17" font-weight="800" fill="#c05e00">Milk Booster</text>
+      <!-- tagline bar -->
+      <rect x="60" y="240" width="180" height="32" rx="6" fill="#1f7a33"/>
+      <text x="150" y="263" text-anchor="middle" font-family="Mukta, 'Noto Sans Devanagari', sans-serif" font-size="17" font-weight="700" fill="#ffffff">सही पोषण, ज़्यादा दूध</text>
+      <!-- pasture illustration -->
+      <rect x="52" y="286" width="196" height="86" rx="12" fill="url(#skyGrad)"/>
+      <circle cx="220" cy="308" r="14" fill="url(#sunGrad)"/>
+      <path d="M52 350 Q100 332 150 344 Q200 356 248 340 L248 360 a12 12 0 0 1 -12 12 L64 372 a12 12 0 0 1 -12 -12 Z" fill="#3f9b52"/>
+      <use href="#cow" transform="translate(78,312) scale(1.15)" fill="#2b4a38"/>
+      <use href="#cow" transform="translate(150,318) scale(0.95) scale(-1,1) translate(-60,0)" fill="#3a5a45"/>
+      <!-- weight roundel -->
+      <circle cx="236" cy="384" r="34" fill="#ef8a1d" stroke="#ffffff" stroke-width="4"/>
+      <text x="236" y="381" text-anchor="middle" font-family="Mukta, sans-serif" font-size="19" font-weight="800" fill="#ffffff">50 kg</text>
+      <text x="236" y="397" text-anchor="middle" font-family="Mukta, sans-serif" font-size="8.5" font-weight="700" fill="#ffffff" letter-spacing="1">NET WT.</text>
+      <!-- premium seal -->
+      <circle cx="66" cy="384" r="26" fill="#c9a227"/>
+      <circle cx="66" cy="384" r="21" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="3 2.4"/>
+      <text x="66" y="381" text-anchor="middle" font-family="Mukta, sans-serif" font-size="8.5" font-weight="800" fill="#ffffff" letter-spacing="0.6">PREMIUM</text>
+      <text x="66" y="392" text-anchor="middle" font-family="Mukta, sans-serif" font-size="8.5" font-weight="800" fill="#ffffff" letter-spacing="0.6">QUALITY</text>
     </g>
   </defs>
 </svg>
 
 <header>
   <div class="nav">
-    <a href="index.html" class="logo">
-      <span class="logo-icon"><svg viewBox="0 0 120 120"><use href="#savera-logo"/></svg></span>
-      Savera Pashu Aahaar
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 120 120"><use href="#savera-logo"/></svg>
+      <span class="brand-name">
+        <span class="hi">सवेरा पशु आहार</span>
+        <span class="en">Savera Pashu Aahaar</span>
+      </span>
     </a>
     <nav class="nav-links">
       <a href="#product">Our Feed</a>
@@ -45,224 +104,293 @@
       <a href="#support">Farmer Support</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
+      <a class="nav-cta" href="tel:+919305417364">Call +91 93054 17364</a>
     </nav>
   </div>
 </header>
 
-<section class="hero">
-  <div class="hero-inner">
-    <div class="hero-logo"><svg viewBox="0 0 120 120"><use href="#savera-logo"/></svg></div>
-    <h1>Savera Pashu Aahaar</h1>
-    <p class="subtitle">Premium balanced cattle feed for cows and buffaloes — made for India's dairy farmers.</p>
-    <p class="tagline-hi">सही पोषण, ज़्यादा दूध — सवेरा पशु आहार अपनाएं और ज़्यादा दूध पायें।</p>
-    <div class="hero-badges">
-      <span class="hero-badge">उच्च आहार</span>
-      <span class="hero-badge">सेहतमंद पशु</span>
-      <span class="hero-badge">स्वादिष्ट दूध</span>
+<!-- ======= Hero ======= -->
+<section class="hero" style="padding:0">
+  <div class="hero-grid">
+    <div>
+      <span class="hero-kicker">★ Premium Quality Cattle Feed · Prayagraj, UP</span>
+      <h1>सही पोषण,<br /><span class="accent">ज़्यादा दूध।</span></h1>
+      <p class="lede">Savera Pashu Aahaar is premium balanced feed for cows and buffaloes — 20% crude protein with vitamins and minerals, crafted for India's dairy farmers. Healthy animals, tastier milk, better yield.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-amber" href="#product">Explore Milk Booster</a>
+        <a class="btn btn-ghost" href="#support">Free WhatsApp सहायता</a>
+      </div>
+      <div class="hero-proof">
+        <div class="proof-item"><div class="num">20%</div><div class="lab">Crude Protein</div></div>
+        <div class="proof-item"><div class="num">50 kg</div><div class="lab">Net Pack</div></div>
+        <div class="proof-item"><div class="num">24×7</div><div class="lab">WhatsApp Support</div></div>
+        <div class="proof-item"><div class="num">UP</div><div class="lab">Made in Prayagraj</div></div>
+      </div>
     </div>
-    <div class="cta-row">
-      <a class="btn btn-primary" href="#product">See Our Feed</a>
-      <a class="btn btn-secondary" href="#support">Free WhatsApp Support</a>
+    <div class="hero-bag">
+      <svg class="bag-svg" viewBox="0 0 300 424"><use href="#savera-bag"/></svg>
     </div>
   </div>
 </section>
 
-<section id="product">
-  <div class="container">
-    <h2 class="section-title">Savera Milk Booster</h2>
-    <p class="section-sub">Our flagship 50&nbsp;kg premium cattle feed — complete, balanced nutrition for milking cows and buffaloes.</p>
+<!-- ======= Product ======= -->
+<section id="product" class="on-white">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our Flagship Feed</span>
+      <h2>Savera Milk Booster</h2>
+      <p>Complete, balanced nutrition for milking cows and buffaloes — with the full composition printed honestly on every bag.</p>
+    </div>
     <div class="product-grid">
-      <div class="product-visual">
-        <div class="bag-logo"><svg viewBox="0 0 120 120"><use href="#savera-logo"/></svg></div>
-        <h3>पशु आहार</h3>
-        <div><span class="bag-line">Milk Booster</span></div>
-        <div><span class="bag-tagline">सही पोषण, ज़्यादा दूध</span></div>
-        <div><span class="bag-weight">50kg<small>NET WEIGHT</small></span></div>
+      <div class="product-stage reveal">
+        <svg class="bag-svg" viewBox="0 0 300 424"><use href="#savera-bag"/></svg>
       </div>
-      <div class="product-details">
+      <div class="product-copy reveal">
         <h3>Guaranteed composition</h3>
-        <table class="comp-table">
-          <tr><th>Nutrient</th><th style="text-align:right">Content</th></tr>
-          <tr><td>Crude Protein</td><td>20%</td></tr>
-          <tr><td>Crude Fat</td><td>3%</td></tr>
-          <tr><td>Crude Fibre</td><td>7%</td></tr>
-          <tr><td>Calcium</td><td>0.8%</td></tr>
-          <tr><td>Phosphorus</td><td>0.8%</td></tr>
-          <tr><td>Vitamin A</td><td>6000</td></tr>
-          <tr><td>Common Salt</td><td>1%</td></tr>
-          <tr><td>Moisture</td><td>11%</td></tr>
-        </table>
-        <h3>How to feed (खिलाने की विधि)</h3>
-        <ul class="feeding-list">
-          <li>Soak the feed in water for half an hour before feeding, then mix with dry bhusa and green fodder. (खिलाने से आधा घंटा पूर्व पानी में भिगोयें, फिर सूखे भूसे और हरे चारे के साथ मिलाकर खिलायें।)</li>
-          <li>For body maintenance, feed 2&nbsp;kg per cow/buffalo per day. (शारीरिक पोषण के लिए प्रति गाय/भैंस 2 किलो प्रतिदिन।)</li>
-          <li>Add 500&nbsp;g extra per litre of daily milk production. (प्रति किलो दुग्ध उत्पादन पर 500 ग्राम अतिरिक्त।)</li>
-          <li>Calves above 6 months: 500&nbsp;g to 2&nbsp;kg per day according to age and weight. (6 महीने से अधिक आयु के पशुओं को आयु एवं वजन के अनुसार।)</li>
-          <li>Store in a cool and dry place. (ठंडी और सूखी जगह पर रखें।)</li>
-        </ul>
+        <span class="hi-line">हर बोरी पर छपा हुआ — कोई मिलावट नहीं</span>
+        <p>Every 50&nbsp;kg bag delivers the protein, energy, and minerals a milking animal needs alongside green and dry fodder:</p>
+        <div class="nutrient-grid">
+          <div class="nutrient hero-stat"><div class="val">20%</div><div class="name">Crude Protein</div></div>
+          <div class="nutrient"><div class="val">3%</div><div class="name">Crude Fat</div></div>
+          <div class="nutrient"><div class="val">7%</div><div class="name">Crude Fibre</div></div>
+          <div class="nutrient"><div class="val">6000</div><div class="name">Vitamin A</div></div>
+          <div class="nutrient"><div class="val">0.8%</div><div class="name">Calcium</div></div>
+          <div class="nutrient"><div class="val">0.8%</div><div class="name">Phosphorus</div></div>
+          <div class="nutrient"><div class="val">1%</div><div class="name">Common Salt</div></div>
+          <div class="nutrient"><div class="val">11%</div><div class="name">Moisture</div></div>
+        </div>
+        <p class="fine-print">Composition as printed on the pack. Store in a cool, dry place.</p>
+      </div>
+    </div>
+
+    <div class="feed-guide">
+      <div class="feed-step reveal">
+        <div class="n">1</div>
+        <h4>Soak before feeding</h4>
+        <p>Soak the feed in water for half an hour, then mix with dry bhusa and green fodder.</p>
+        <span class="hi">आधा घंटा पानी में भिगोयें, फिर भूसे व हरे चारे में मिलायें।</span>
+      </div>
+      <div class="feed-step reveal">
+        <div class="n">2</div>
+        <h4>2 kg daily for the body</h4>
+        <p>Feed 2&nbsp;kg per cow or buffalo every day for body maintenance.</p>
+        <span class="hi">शारीरिक पोषण के लिए 2 किलो प्रतिदिन।</span>
+      </div>
+      <div class="feed-step reveal">
+        <div class="n">3</div>
+        <h4>+500 g per litre of milk</h4>
+        <p>Add 500&nbsp;g extra for every litre of daily milk production.</p>
+        <span class="hi">प्रति किलो दूध पर 500 ग्राम अतिरिक्त।</span>
+      </div>
+      <div class="feed-step reveal">
+        <div class="n">4</div>
+        <h4>Calves 6 months +</h4>
+        <p>Give 500&nbsp;g to 2&nbsp;kg per day according to age and body weight.</p>
+        <span class="hi">आयु एवं वजन के अनुसार 500 ग्राम से 2 किलो।</span>
       </div>
     </div>
   </div>
 </section>
 
-<section id="buy" style="background: var(--bg-card);">
-  <div class="container">
-    <h2 class="section-title">Where to buy</h2>
-    <p class="section-sub">Savera Pashu Aahaar reaches farmers through local retail stores and our distributor network.</p>
-    <div class="steps">
-      <div class="step">
-        <div class="step-num">1</div>
-        <h3>At your local retail store</h3>
-        <p>Ask for the Savera Pashu Aahaar 50&nbsp;kg bag at your nearby cattle feed / agri-input store. Look for the सवेरा sunrise logo on the pack.</p>
+<!-- ======= Where to buy ======= -->
+<section id="buy" class="on-sand">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Availability</span>
+      <h2>Where to buy Savera</h2>
+      <p>Savera reaches farmers through local retail stores and our growing distributor network across Uttar Pradesh.</p>
+    </div>
+    <div class="buy-grid">
+      <div class="buy-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M3 9h18"/><path d="M9 20v-6h6v6"/></svg></div>
+        <h3>Your local feed store</h3>
+        <p>Ask for the Savera Pashu Aahaar 50&nbsp;kg bag at your nearby cattle-feed or agri-input store. Look for the सवेरा sunrise on the pack.</p>
       </div>
-      <div class="step">
-        <div class="step-num">2</div>
+      <div class="buy-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h14v9H1z"/><path d="M15 10h4l3 3v3h-7"/><circle cx="6" cy="18.5" r="1.8"/><circle cx="18" cy="18.5" r="1.8"/></svg></div>
         <h3>Through our distributors</h3>
-        <p>Retailers and bulk buyers can connect directly with our distributor network for regular supply. Call us to find the distributor for your area.</p>
+        <p>Retailers and bulk buyers can connect directly with the distributor for their area for regular supply — call us to get connected.</p>
       </div>
-      <div class="step">
-        <div class="step-num">3</div>
+      <div class="buy-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l7-5 7 5"/><path d="M21 21V13"/><path d="M3 21h18"/><path d="M15 21v-4a2 2 0 0 0-4 0v4"/></svg></div>
         <h3>Become a distributor</h3>
-        <p>Want to bring Savera to your district? Contact us on <a href="#contact">phone or email</a> to discuss distribution partnerships.</p>
+        <p>Want to bring Savera to your district? Talk to us about distribution partnerships — <a href="tel:+919305417364">+91 93054 17364</a>.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="support">
-  <div class="container">
-    <h2 class="section-title">Free WhatsApp support for Savera farmers</h2>
-    <p class="section-sub">Every Savera farmer gets free feeding guidance in Hindi — by text or voice note, right on WhatsApp. आपका अपना पशु आहार सलाहकार।</p>
-    <div class="features">
-      <div class="feature">
-        <span class="feature-icon">💬</span>
-        <h3>Ask in Hindi, by voice or text</h3>
-        <p>Send your question as a simple WhatsApp message or a voice note in everyday Hindi. Replies come back the same way — spoken or written.</p>
-      </div>
-      <div class="feature">
-        <span class="feature-icon">🐄</span>
-        <h3>Advice for your animal</h3>
-        <p>Tell us once about your cow or buffalo — breed, age, milk yield, lactation stage — and every answer is tailored to your animal.</p>
-      </div>
-      <div class="feature">
-        <span class="feature-icon">🌾</span>
-        <h3>Season-aware ration guidance</h3>
-        <p>Fodder availability changes with kharif and rabi seasons. Our guidance adjusts — berseem, jowar, bajra, maize fodder, oil cakes, and mineral mixture.</p>
-      </div>
-      <div class="feature">
-        <span class="feature-icon">🩺</span>
-        <h3>Vet-safe</h3>
-        <p>We advise on feeding and nutrition only. For sickness or unusual symptoms, we always refer you to a qualified pashu chikitsak (veterinarian).</p>
-      </div>
-      <div class="feature">
-        <span class="feature-icon">🆓</span>
-        <h3>Completely free</h3>
-        <p>The support service costs nothing — no subscription, no charges. It is our way of standing with the farmers who trust Savera.</p>
-      </div>
-      <div class="feature">
-        <span class="feature-icon">🔒</span>
-        <h3>Private &amp; secure</h3>
-        <p>Your conversations are used only to help you better. We never sell your data. See our <a href="privacy.html">privacy policy</a>.</p>
-      </div>
+<!-- ======= WhatsApp support ======= -->
+<section id="support" class="on-white">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">सवेरा किसान सहायता</span>
+      <h2>Free WhatsApp support, in Hindi</h2>
+      <p>Every Savera farmer gets a personal feeding advisor on WhatsApp — text or voice note, day or night, completely free.</p>
     </div>
-  </div>
-</section>
-
-<section id="about" style="background: var(--bg-card);">
-  <div class="container">
-    <h2 class="section-title">About Savera Pashu Aahaar</h2>
-    <p class="section-sub">A Prayagraj-based cattle feed brand committed to better nutrition for India's dairy animals.</p>
-    <div class="about-grid">
-      <div class="about-text">
-        <h2>Our story</h2>
-        <p>Savera (सवेरा) means "morning" — a new beginning. From Prayagraj, Uttar Pradesh, we make premium balanced cattle feed so that every dairy farmer's day starts with healthy animals and better milk.</p>
-        <p>Savera Pashu Aahaar is marketed by <strong>Atuma Cattle Feed</strong> (ADA Colony, Naini, Prayagraj) and manufactured by <strong>Saket Industries</strong> (Manjhanpur, Kaushambi, Uttar Pradesh).</p>
-        <p>We go beyond the bag: every Savera farmer gets free feeding guidance in Hindi on WhatsApp — because the right feed works best when it is fed the right way.</p>
-      </div>
-      <div class="about-card">
-        <h3>Why farmers choose Savera</h3>
-        <ul>
-          <li>Premium quality, balanced formulation — 20% crude protein with vitamins and minerals</li>
-          <li>Made for Indian cows and buffaloes and Indian fodder conditions</li>
-          <li>Honest, printed composition on every bag</li>
-          <li>Available through local retail stores and distributors</li>
-          <li>Free Hindi feeding support on WhatsApp — voice notes welcome</li>
-          <li>Health concerns always referred to a qualified veterinarian</li>
+    <div class="support-grid">
+      <div class="reveal">
+        <ul class="support-points">
+          <li>
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg></span>
+            <div><h4>Ask in Hindi — voice or text</h4><p>Send a message or a voice note in everyday Hindi. Replies come back the same way, spoken or written.</p></div>
+          </li>
+          <li>
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></span>
+            <div><h4>Advice tailored to your animal</h4><p>Tell us once about your cow or buffalo — breed, age, milk yield, lactation stage — and every answer fits your animal.</p></div>
+          </li>
+          <li>
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M12 9c3 0 5-2 5-6-4 0-5 2-5 6zM12 15c-3 0-5-2-5-6 4 0 5 2 5 6z"/></svg></span>
+            <div><h4>Season-aware ration guidance</h4><p>Kharif or rabi, berseem or bhusa — guidance adjusts to what fodder is affordable and available near you.</p></div>
+          </li>
+          <li>
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8v6M9 11h6"/></svg></span>
+            <div><h4>Vet-safe, always</h4><p>We advise on feeding only. For sickness or unusual symptoms we always refer you to a qualified pashu chikitsak.</p></div>
+          </li>
         </ul>
       </div>
+      <div class="reveal">
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="chat-top">
+              <svg class="avatar" viewBox="0 0 120 120"><use href="#savera-logo"/></svg>
+              <div class="t"><b>सवेरा पशु आहार</b><span>पशु आहार सलाहकार · online</span></div>
+            </div>
+            <div class="chat-body">
+              <div class="bubble user">मेरी भैंस रोज़ 8 लीटर दूध देती है। कितना दाना दूँ?</div>
+              <div class="bubble bot">शरीर के लिए 2 किलो + दूध के लिए 4 किलो — कुल <b>6 किलो सवेरा पशु आहार</b> प्रतिदिन दें। खिलाने से आधा घंटा पहले पानी में भिगोयें। 🌾</div>
+              <div class="bubble user">
+                <span class="voice">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+                  <span class="wave"><i style="height:8px"></i><i style="height:14px"></i><i style="height:10px"></i><i style="height:16px"></i><i style="height:7px"></i><i style="height:12px"></i><i style="height:9px"></i></span>
+                  0:11
+                </span>
+              </div>
+              <div class="bubble bot">जी, हरे चारे के साथ सूखा भूसा ज़रूर मिलायें। अगर पशु चारा छोड़ रहा है तो नज़दीकी पशु चिकित्सक से ज़रूर मिलें। 🙏</div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="cta-strip">
-  <h2>सवेरा पशु आहार अपनाएं और ज़्यादा दूध पायें</h2>
-  <p>Find Savera at your local feed store, or reach out to us directly.</p>
-  <a class="btn btn-primary" href="#contact">Contact us</a>
-</section>
-
-<section id="contact">
-  <div class="container">
-    <h2 class="section-title">Contact</h2>
-    <p class="section-sub">For orders, distribution, farmer support, or any questions.</p>
-    <div class="contact-card">
-      <div class="contact-row">
-        <span class="contact-label">Brand</span>
-        <span>Savera Pashu Aahaar (सवेरा पशु आहार)</span>
+<!-- ======= About ======= -->
+<section id="about" class="on-sand">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our Story</span>
+      <h2>About Savera Pashu Aahaar</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p class="lead-line">सवेरा means morning — a new beginning. We make feed so every farmer's day starts with healthy animals and better milk.</p>
+        <p>From Prayagraj, Uttar Pradesh, Savera Pashu Aahaar brings premium balanced cattle feed to dairy farmers — formulated for Indian cows and buffaloes and Indian fodder conditions, with the full composition printed honestly on every bag.</p>
+        <p>And we go beyond the bag: every Savera farmer gets free feeding guidance in Hindi on WhatsApp, because the right feed works best when it is fed the right way.</p>
       </div>
-      <div class="contact-row">
-        <span class="contact-label">Marketed by</span>
-        <span>Atuma Cattle Feed, ADA Colony, Naini, Prayagraj, Uttar Pradesh — 211008</span>
-      </div>
-      <div class="contact-row">
-        <span class="contact-label">Manufactured by</span>
-        <span>Saket Industries, Gauspur Tikri, Osa, Manjhanpur, Kaushambi, Uttar Pradesh — 212207</span>
-      </div>
-      <div class="contact-row">
-        <span class="contact-label">Phone</span>
-        <span><a href="tel:+919305417364">+91 93054 17364</a></span>
-      </div>
-      <div class="contact-row">
-        <span class="contact-label">Email</span>
-        <span><a href="mailto:atumafeed@gmail.com">atumafeed@gmail.com</a></span>
-      </div>
-      <div class="contact-row">
-        <span class="contact-label">WhatsApp support</span>
-        <span>Coming soon — pending Meta business verification</span>
-      </div>
-      <div class="contact-row">
-        <span class="contact-label">Website</span>
-        <span><a href="https://www.saverapashuaahar.com">www.saverapashuaahar.com</a></span>
+      <div class="org-cards reveal">
+        <div class="org-card">
+          <span class="role">Marketed by</span>
+          <h4>Atuma Cattle Feed</h4>
+          <p>ADA Colony, Naini, Prayagraj, Uttar Pradesh — 211008</p>
+        </div>
+        <div class="org-card">
+          <span class="role">Manufactured by</span>
+          <h4>Saket Industries</h4>
+          <p>Gauspur Tikri, Osa, Manjhanpur, Kaushambi, Uttar Pradesh — 212207</p>
+        </div>
+        <div class="org-card">
+          <span class="role">Farmer promise</span>
+          <h4>Honest nutrition, real support</h4>
+          <p>Printed composition, premium quality, and a free Hindi helpline for every Savera farmer.</p>
+        </div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ======= CTA band ======= -->
+<section class="on-white" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <h2>सवेरा पशु आहार अपनाएं, ज़्यादा दूध पायें।</h2>
+        <p>Find Savera at your local feed store, or call us for your nearest distributor.</p>
+      </div>
+      <a class="btn btn-amber" href="tel:+919305417364">Call +91 93054 17364</a>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Contact ======= -->
+<section id="contact" class="on-white" style="padding-top:24px">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Get in touch</span>
+      <h2>Contact us</h2>
+      <p>For orders, distribution, farmer support, or any questions about Savera Pashu Aahaar.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div>
+        <h4>Phone &amp; WhatsApp</h4>
+        <p><a href="tel:+919305417364">+91 93054 17364</a></p>
+        <p>WhatsApp advisory: coming soon — pending Meta business verification.</p>
+      </div>
+      <div class="contact-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+        <h4>Email</h4>
+        <p><a href="mailto:atumafeed@gmail.com">atumafeed@gmail.com</a></p>
+        <p>We reply within 2 business days.</p>
+      </div>
+      <div class="contact-card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+        <h4>Address</h4>
+        <p>Atuma Cattle Feed, ADA Colony, Naini, Prayagraj, Uttar Pradesh — 211008</p>
+      </div>
+    </div>
+    <p class="contact-note">Website: <a href="https://www.saverapashuaahar.com">www.saverapashuaahar.com</a></p>
   </div>
 </section>
 
 <footer>
-  <div class="footer-inner">
-    <div class="footer-col">
-      <h4>Savera Pashu Aahaar</h4>
-      <p style="opacity: 0.8;">Premium cattle feed from Prayagraj, Uttar Pradesh — with free Hindi feeding support for our farmers on WhatsApp. सही पोषण, ज़्यादा दूध।</p>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg class="brand-mark" viewBox="0 0 120 120"><use href="#savera-logo"/></svg>
+          <b>Savera Pashu Aahaar</b>
+        </div>
+        <p>Premium cattle feed from Prayagraj, Uttar Pradesh — with free Hindi feeding support for our farmers on WhatsApp. सही पोषण, ज़्यादा दूध।</p>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <a href="#product">Our Feed</a>
+        <a href="#buy">Where to Buy</a>
+        <a href="#support">Farmer Support</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
     </div>
-    <div class="footer-col">
-      <h4>Site</h4>
-      <a href="index.html">Home</a>
-      <a href="#product">Our Feed</a>
-      <a href="#buy">Where to Buy</a>
-      <a href="#support">Farmer Support</a>
-      <a href="#contact">Contact</a>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Savera Pashu Aahaar · Atuma Cattle Feed, Prayagraj.</span>
+      <span>Manufactured by Saket Industries, Kaushambi (UP)</span>
     </div>
-    <div class="footer-col">
-      <h4>Legal</h4>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms of Service</a>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    © <span id="year"></span> Savera Pashu Aahaar · Atuma Cattle Feed, Prayagraj. All rights reserved.
   </div>
 </footer>
 
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
 
 </body>
 </html>

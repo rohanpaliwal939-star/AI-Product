@@ -4,41 +4,53 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Terms of Service — Savera Pashu Aahaar</title>
-  <meta name="description" content="Terms of service for Savera Pashu Aahaar, the free WhatsApp cattle feed advisory for Indian dairy farmers." />
+  <meta name="description" content="Terms of service for Savera Pashu Aahaar — the premium cattle feed brand and its free WhatsApp feeding support for Indian dairy farmers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<svg width="0" height="0" style="position:absolute">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd257"/><stop offset="1" stop-color="#f0930f"/>
+    </linearGradient>
     <g id="savera-logo">
-      <circle cx="60" cy="60" r="58" fill="#fdf6d8" stroke="#ffffff" stroke-width="2"/>
-      <g stroke="#f9e79b" stroke-width="5" stroke-linecap="round">
-        <line x1="60" y1="14" x2="60" y2="28"/>
-        <line x1="30" y1="26" x2="38" y2="38"/>
-        <line x1="90" y1="26" x2="82" y2="38"/>
-        <line x1="14" y1="52" x2="28" y2="56"/>
-        <line x1="106" y1="52" x2="92" y2="56"/>
+      <circle cx="60" cy="60" r="58" fill="#fdf6d8"/>
+      <circle cx="60" cy="60" r="58" fill="none" stroke="#ffffff" stroke-width="3"/>
+      <g stroke="#f7c94b" stroke-width="5" stroke-linecap="round" opacity="0.9">
+        <line x1="60" y1="12" x2="60" y2="26"/>
+        <line x1="29" y1="24" x2="37" y2="36"/>
+        <line x1="91" y1="24" x2="83" y2="36"/>
+        <line x1="13" y1="50" x2="27" y2="54"/>
+        <line x1="107" y1="50" x2="93" y2="54"/>
       </g>
-      <circle cx="60" cy="58" r="24" fill="#f6b921"/>
-      <path d="M2 78 Q30 58 60 74 Q90 58 118 78 L118 90 Q60 70 2 90 Z" fill="#2e8b40"/>
-      <path d="M0 84 Q60 62 120 84 L120 120 L0 120 Z" fill="#1f7a33"/>
-      <text x="60" y="104" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="30" font-weight="700" fill="#ffffff">सवेरा</text>
+      <circle cx="60" cy="57" r="24" fill="url(#sunGrad)"/>
+      <path d="M2 76 Q30 56 60 72 Q90 56 118 76 L118 88 Q60 68 2 88 Z" fill="#2e8b40"/>
+      <path d="M0 82 Q60 60 120 82 L120 120 L0 120 Z" fill="#1f7a33"/>
+      <path d="M0 82 Q60 60 120 82 L120 92 Q60 72 0 92 Z" fill="#26913c"/>
+      <text x="60" y="105" text-anchor="middle" font-family="Mukta, 'Noto Sans Devanagari', sans-serif" font-size="30" font-weight="800" fill="#ffffff">सवेरा</text>
     </g>
   </defs>
 </svg>
 
 <header>
   <div class="nav">
-    <a href="index.html" class="logo">
-      <span class="logo-icon"><svg viewBox="0 0 120 120"><use href="#savera-logo"/></svg></span>
-      Savera Pashu Aahaar
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 120 120"><use href="#savera-logo"/></svg>
+      <span class="brand-name">
+        <span class="hi">सवेरा पशु आहार</span>
+        <span class="en">Savera Pashu Aahaar</span>
+      </span>
     </a>
     <nav class="nav-links">
       <a href="index.html#product">Our Feed</a>
       <a href="index.html#support">Farmer Support</a>
       <a href="index.html#about">About</a>
       <a href="index.html#contact">Contact</a>
+      <a class="nav-cta" href="tel:+919305417364">Call +91 93054 17364</a>
     </nav>
   </div>
 </header>
@@ -115,26 +127,32 @@
 </main>
 
 <footer>
-  <div class="footer-inner">
-    <div class="footer-col">
-      <h4>Savera Pashu Aahaar</h4>
-      <p style="opacity: 0.8;">Premium cattle feed from Prayagraj, Uttar Pradesh — with free Hindi feeding support for our farmers on WhatsApp.</p>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg class="brand-mark" viewBox="0 0 120 120"><use href="#savera-logo"/></svg>
+          <b>Savera Pashu Aahaar</b>
+        </div>
+        <p>Premium cattle feed from Prayagraj, Uttar Pradesh — with free Hindi feeding support for our farmers on WhatsApp. सही पोषण, ज़्यादा दूध।</p>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <a href="index.html">Home</a>
+        <a href="index.html#product">Our Feed</a>
+        <a href="index.html#support">Farmer Support</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
     </div>
-    <div class="footer-col">
-      <h4>Site</h4>
-      <a href="index.html">Home</a>
-      <a href="index.html#product">Our Feed</a>
-      <a href="index.html#support">Farmer Support</a>
-      <a href="index.html#contact">Contact</a>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Savera Pashu Aahaar · Atuma Cattle Feed, Prayagraj.</span>
+      <span>Manufactured by Saket Industries, Kaushambi (UP)</span>
     </div>
-    <div class="footer-col">
-      <h4>Legal</h4>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms of Service</a>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    © <span id="year"></span> Savera Pashu Aahaar. All rights reserved.
   </div>
 </footer>
 
